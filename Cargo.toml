@@ -1,0 +1,8 @@
+[package]
+name = "attos-drivers"
+version = "0.1.0"
+edition = "2021"
+description = "Atto OS driver registry foundation: bind/unbind lifecycle, probe results, IRQ line map"
+license = "Apache-2.0"
+
+[dependencies]
