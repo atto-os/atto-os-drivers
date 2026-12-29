@@ -6,3 +6,6 @@ description = "Atto OS driver registry foundation: bind/unbind lifecycle, probe 
 license = "Apache-2.0"
 
 [dependencies]
+
+[dev-dependencies]
+attos-hal = { git = "https://github.com/atto-os/atto-os-hal", rev = "9a9702c3f74e83aa969a5662a8be6ddf105bda03" }
